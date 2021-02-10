@@ -1,0 +1,1 @@
+The Xml Data format is built as follows:
